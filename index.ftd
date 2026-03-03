@@ -1,0 +1,209 @@
+-- p.site-page: Launch Pad
+inset: $ds.spaces.inset-square.zero
+spacing: $ds.spaces.vertical-gap.extra-large
+align-content: top-center
+document-title: Launch Pad
+document-description: Launch Pad is a landing page website.
+document-image: https://launch-pad.fifthtry.site/-/launch-pad.fifthtry.site/assets/hero-img-dark.jpg
+
+-- hero.hero-right-hug: We Transform ideas into digital outcomes.
+image: $assets.files.assets.hero-img.jpg
+primary-cta: Button
+primary-cta-link: index.html
+primary-cta-icon: $assets.files.assets.arrow-icon.svg
+line: true
+width.fixed.px if { ftd.device != "mobile"}: 1380
+
+We are an award-winning strategic design company that provides 
+consultancy services and help you create outstanding digital products.
+
+-- hero.hero-top-image: Lorem ipsum dolor.
+image: $assets.files.assets.writer.svg
+
+Lorem ipsum dolor sit amet. 
+
+Consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+
+-- ds.row:
+wrap: true
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.card-image.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.card-image.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.card-image.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.card-image.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.magnifine-card: Transform ideas.
+icon: $assets.files.assets.card-image.png
+with-animation: true
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- end: ds.row
+
+-- ds.row:
+background.solid: $inherited.colors.background.step-2
+radius: $ds.radius.zero
+inset: $ds.spaces.inset-square.large
+
+-- acc.right-hug-accordion: Lorem ipsum dolor sit amet
+accordions: $accordions
+no-icon: true
+background: true
+
+-- end: ds.row
+
+-- ds.column:
+inset: $ds.spaces.inset-square.zero
+spacing: $ds.spaces.vertical-gap.extra-large
+
+-- ds.heading-large: Lorem Ipsum
+
+-- ds.row:
+wrap: true
+spacing: $ds.spaces.horizontal-gap.extra-large
+inset: $ds.spaces.inset-square.large
+
+-- card.metric-card: Transform ideas.
+icon: $assets.files.assets.puzzle.svg
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- card.metric-card: Transform ideas.
+icon: $assets.files.assets.tree.svg
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua.
+
+-- end: ds.row
+
+-- end: ds.column
+
+-- ds.row:
+radius: $ds.radius.zero
+
+-- testimonials.testimonial-right-hug: Lorem ipsum dolor sit amet
+sub-title: Testimonials
+
+-- testimonials.testimonial-content: CPTO, Spacetech Company
+
+ThinkEd exhibited a deep understanding of our technical requirements and
+organizational culture. The teams they assembled showcased top-tier talent,
+driving our Data Science initiatives to new heights. Monika is not only an
+expert in deep tech, She also helped build our product and business teams.
+Her diligence, precision, and commitment to delivering quality candidates
+were impressive throughout the testimonial. I highly recommend Monika and ThinkEd
+if you are looking for an expert who is also a pleasure to work with.
+
+-- testimonials.testimonial-content: CIO, A spacetech company building Satellites
+
+Navigating the complexities of space tech recruitment can be challenging.
+ThinkEd not only sourced highly niche and technical profiles but also
+tailored them to perfectly match our unique needs. Their unwavering
+commitment to comprehending our specialized requirements streamlined the
+recruitment testimonial, making it remarkably smooth and efficient I
+wholeheartedly recommend Monika and ThinkEd for anyone aiming to build
+top-notch deep learning teams. 
+
+-- testimonials.testimonial-content: CEO, Leading AI company in Supply Chain
+
+ThinkEd delivered exceptional talent—scientists, data scientists, and product
+managers—from Ivy League backgrounds in record time. Their understanding of
+our needs and ability to provide the perfect fit has been invaluable. These
+hires are already driving significant impact and innovation within our team.
+
+-- testimonials.testimonial-content: VP, Global Analytics Company
+
+Working with ThinkEd has been a game-changer for us. Their deep expertise and
+understanding of our Analytics business have streamlined our hiring testimonial
+for niche roles in data science and technical leadership. They consistently
+provide highly relevant candidates, saving us time and effort. ThinkEd's
+professionalism and personalized service make them our go-to partner for
+talent acquisition. Highly recommended!
+
+-- end: testimonials.testimonial-right-hug
+
+-- end: ds.row
+
+-- end: p.site-page
+
+
+
+
+
+
+
+
+-- acc.accordion-list list accordions:
+
+-- acc.accordion-list: Are there really zero fees?
+
+At fastn, we believe businesses shouldn’t have to wait or pay to access money
+they’ve already earned. That’s why it doesn’t cost a penny to create an account
+and there are zero transaction fees when you use the fastn platform to pay and
+get paid. If you decide to leverage some of our more premium payment features
+(like fastn Flow, which lets you get paid before your client pays you) there
+may be a small service fee—
+
+At fastn, we believe businesses shouldn’t have to wait or pay to access money
+they’ve already earned. That’s why it doesn’t cost a penny to create an account
+and there are zero transaction fees when you use the fastn platform to pay and
+get paid. If you decide to leverage some of our more premium payment features
+(like fastn Flow, which lets you get paid before your client pays you) there
+may be a small service fee—
+
+-- acc.accordion-list: Is fastn secure?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- acc.accordion-list: Does fastn replace my accounting software?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- acc.accordion-list: Is fastn a bank?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- acc.accordion-list: Are the payments really instant?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- acc.accordion-list: Do my clients and vendors have to sign up for fastn too?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- acc.accordion-list: How does fastn make money?
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque molestie ante
+in luctus rutrum.
+
+-- end: accordions

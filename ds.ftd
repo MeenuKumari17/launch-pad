@@ -1,0 +1,24 @@
+-- import: footer.fifthtry.site
+
+-- import: design-system.fifthtry.site
+export: site-header, site-footer, borders, button, icon-button, primary-button, toggle-image-link, image, secondary-button, text-area, circle-text-button, phosphor-icon-button, inline-row, footer-link, copyright-text, page-widths, header-link, page, heading-hero, heading-large, heading-medium, heading-small, heading-tiny, copy-large, copy-regular, copy-small, fine-print, source-code, link, section-row, section-column, column, element-radius, radius, row, flush, gap, hv, spaces, border-data, border-bottom, alert, container, text-input, danger-button, checkbox, link-button, floater, copy-to-clipboard-text, copy-to-clipboard-icon, label-text, package-info, storybook, code, divider, widths, colors, types
+
+-- ftd.image-src site-logo: $setting.site-logo
+-- string site-url: $setting.site-url
+-- string copyright: $setting.copyright
+
+-- ds.page-widths widths:
+regular.px: 1540
+narrow.px: 1260
+wide.px: 1800
+
+
+-- component site-footer:
+
+-- footer.basic-footer:
+footer-links: $footer.sitemap.sections
+copyright: $setting.copyright
+site-url: $setting.site-url
+site-logo: $setting.site-logo
+
+-- end: site-footer

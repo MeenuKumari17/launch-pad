@@ -1,0 +1,4 @@
+-- ftd.image-src site-logo: $assets.files.assets.logo.svg
+-- string site-url: /
+-- string copyright: Copyright 2025
+-- string site-name: Launch Pad
